@@ -658,8 +658,7 @@ def getMountDisks():
 
     print(f"retval: {retval}")
 
-    systemDisks = ["/dev/shm", "/run", "/run/credentials/systemd-journald.service",
-                   "/run/credentials/systemd-resolved.service", "/run/snapd/ns", "/var/snap"]
+    systemDisks = ["/run", "/var/snap", "/proc", "/sys", "/dev/pts", "/dev"]
 
     for line in retval.splitlines():
         if line:
@@ -667,12 +666,6 @@ def getMountDisks():
             name = line.split()[2].strip()
             #print(str(name))
             if "tmpfs" != line.split()[0].strip():
-                continue
-            if re.match(r"/run/user/\d+$", name) or \
-               re.match("^/tmp$", name) or \
-               re.match("^/run/lock$", name):
-                continue
-            if re.search("/var/snap", name):
                 continue
             if any(name in item for item in systemDisks):
                 continue
