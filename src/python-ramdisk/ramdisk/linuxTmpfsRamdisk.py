@@ -674,6 +674,8 @@ def getMountDisks():
                 continue
             if re.search("/var/snap", name):
                 continue
+            if any(name in item for item in systemDisks):
+                continue
             if name not in systemDisks:
                 print(name)
                 diskDict[name] = "/dev/tmpfs"
