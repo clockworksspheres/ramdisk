@@ -676,6 +676,8 @@ def getMountDisks():
                 continue
             if any(name in item for item in systemDisks):
                 continue
+            if any(item in name for item in systemdisks):
+                continue
             if name not in systemDisks:
                 print(name)
                 diskDict[name] = "/dev/tmpfs"
