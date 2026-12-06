@@ -3,9 +3,9 @@
 The only cross platform project that works completely is the
 python project.
 
-The python project is the origional ramdisk project.
+The python-ramdisk directory is the origional ramdisk project.
 
-C++, golang and rust ports of the project can be found in the "ports" directory.
+The "ports" directory contains C++, golang and rust ports of the project.
 
 See the [text matrix](Docs/testing/TestingMatrix.md) in the Docs directory to see what OS platforms the software works on
 
