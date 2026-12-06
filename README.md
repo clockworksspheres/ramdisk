@@ -56,7 +56,7 @@ ramdisks do not need to be managed by root on macOS.   Tests & DevOps creating a
 
 #### linuxTmpfsRamdisk
 
-tested on Rocky 9, 10 and Ubuntu 24.04 and 26.04 as well as Debian 13.  
+tested on Rocky 9, 10, Alma 10, Ubuntu 24.04 and 26.04 as well as Debian 13.  
 
 Ramdisk class that can use either current method for creating a ramdisk on Linux, currently working on a tmpfs version....  Tests & DevOps creating and managing ramdisks must be carefully managed by root.
 
@@ -64,12 +64,16 @@ Ramdisk class that can use either current method for creating a ramdisk on Linux
 
 #### winAIMRamdisk
 
+tested on Windows 11 x86_64 and Windows 11 arm64
+
 AIM - whose predecessor is ImDisk. Dropping the work so far with ImDisk since it
 is EOL and doesn't officially support Windows 11.  The "aim_ll.exe" must be installed
 and set up prior to using this project.
 
 NOTE: the aim_ll.exe software must be acquired from 
 [Arsenal Recon](https://github.com/ArsenalRecon/Arsenal-Image-Mounter/tree/master/Command%20line%20applications?)
+
+Please be sure to adhere to the Software License appropriate for your use!
 
 ### ramdisk
 
@@ -85,7 +89,7 @@ The origional ramdisk project is written/tested in only python v3.10+, but examp
 
 Future plans to duplicate libraries, tests and examples in other languages as well.  Current ports are in proccess to language targets are C++, Go and Rust, all cross platform, like the original python project.  
 
-Ports have been primarily executed with [grok](http://grok.com), but are all still in various stages of progress on the various platforms.  Each ported language should have it's own set of readme's on setting up build environments, compiling and running.
+[Ports](./src/ports/) have been primarily executed with [grok](http://grok.com), but are all still in various stages of progress on the various platforms.  Each ported language should have it's own set of readme's on setting up build environments, compiling and running.
 
 -----
 
@@ -94,10 +98,10 @@ Ports have been primarily executed with [grok](http://grok.com), but are all sti
 Each language should have an eisenban based Kanban board.
 
 ```
-src/cpp/ramdisk-cppBoard
-src/golang/ramdisk-goBoard
-src/python/ramdiskBoard
-src/rust/ramdisk-rsBoard
+src/ports/cpp/ramdisk-cppBoard
+src/ports/golang/ramdisk-goBoard
+src/ports/rust/ramdisk-rsBoard
+src/python-ramdisk/ramdiskBoard
 ```
 
 eisenban package can be found at:  https://github.com/clockworksspheres/eisenban

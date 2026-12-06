@@ -52,4 +52,4 @@ Unmount the disk connected with this instance.
 
 Linux and macOS do not require any third party software to work.
 
-Windows does - [here is what is required for the ramdisk software to work on Windows](http://github.com/clockworksspheres/ramdisk/blob/ux/src/Docs/SystemSpecifics/Windows/setUpRamdiskDriver.md)
+Windows does - [AIMtk](https://arsenalrecon.com/products/arsenal-image-mounter)  Please be sure to adhere to the Software License appropriate for your use!
