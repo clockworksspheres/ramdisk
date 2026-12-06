@@ -1,8 +1,9 @@
-# Windows System Specifics
+d# Windows System Specifics
 
 # Set Up for Developing
 
 * [Set Up for Developing (on windows)](setUpForDeveloping.md)
+* [Set up SSHD and SSH on Windows](./sshdNssh/SettingUpSshdOnWindows11.md)
 
 # Helpful Hints
 
