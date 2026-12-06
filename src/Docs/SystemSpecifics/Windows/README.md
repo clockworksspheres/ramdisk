@@ -7,6 +7,7 @@
 # Helpful Hints
 
 * [Chocolatey Install and Problems](chocolateyInstallAndProblems.md)
+* [Problems Installing Windows in a Hypervisor](ProblemsInstallingWindowInAHypervisor.md)
 * [Ramdisk Software Setting Up For Windows11](setUpRamdiskDriver.md)
 * [Random Windows Powershell Commands](RandomWindowsPowershellCommands.md)
 * [Running Hypervisors on Windows](RunningHypervisorsOnWindows.md)

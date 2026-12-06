@@ -3,7 +3,7 @@
 
 specifically Rocky Linux, but others will work as well. Using copilot.com:
 
-# First prompt:  "rocky linux on. huper-V windows 11"
+# First prompt:  "rocky linux ondd hyper-V windows 11"
 
 Got it 👍 — you want to run **Rocky Linux** inside **Hyper‑V on Windows 11**. Let me walk you through the setup clearly:
 

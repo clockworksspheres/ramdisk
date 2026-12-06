@@ -75,7 +75,7 @@ the "aim_ll -l" command should return the ramdisks that are installed.  If none 
 
 ### Older version of install instructions
 
-Download the Arsenal Image Mounter drivers from: https://github.com/ArsenalRecon/Arsenal-Image-Mounter/tree/master/DriverSetup/DriverSetup.7z and hit the download icon.
+Download the Arsenal Image Mounter drivers from: https://github.com/ArsenalRecon/Arsenal-Image-Mounter/tree/master/dDriverSetup/DriverSetup.7z and hit the download icon.
 
 Uncompress the files, then do the following, in an administrator powershell window.
 
