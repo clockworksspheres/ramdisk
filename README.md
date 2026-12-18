@@ -12,7 +12,7 @@ A [clockworksspheres](https://clockworksspheres.github.io/) project.
 
 Any project that is cross platform could benefit from a standard interface to access basic functionality the same way across platforms.  This project abstracts operating specific details of creating and maintaining a ramdisk with a single interface that works the same across operating systems.
 
-Runs on macOS, Linux and Windows.
+Runs on Linux, macOS and Windows.
 
 # ramdisk - why?
 
@@ -42,35 +42,35 @@ The code has two active branches, ux (not necessarily stable) and master (stable
 
 Initially developed for python 2.6, but code has since been migrated to 3.10+.  Not believed to work on the python 2 branch any longer.
 
-## Used As a [library](src/Docs/README.md) - Developed for macOS, Linux and Windows
+## Used As a [Python library](src/Docs/README.md) - Developed for macOS, Linux and Windows
 
 ### macRamdisk
 
-tested on macOS Sequoia, Sierra, Ventura, Sonoma, Tahoe and Golden Gate.
+Tested on macOS Sequoia, Sierra, Ventura, Sonoma, Tahoe and Golden Gate.
 
 Instantiating the RamDisk class will create a ramdisk that you can use - in chunks of 1Mb.
 
-ramdisks do not need to be managed by root on macOS.   Tests & DevOps creating and managing ramdisks can be run as a user.
+Ramdisks do not need to be managed by root on macOS.   Tests & DevOps creating and managing ramdisks can be run as a user.
 
 ### Linux
 
 #### linuxTmpfsRamdisk
 
-tested on Rocky 9, 10, Alma 10, Ubuntu 24.04 and 26.04 as well as Debian 13.  
+Tested on Rocky 9, 10, Alma 10, Ubuntu 24.04 and 26.04 as well as Debian 13.
 
-Ramdisk class that can use either current method for creating a ramdisk on Linux, currently working on a tmpfs version....  Tests & DevOps creating and managing ramdisks must be carefully managed by root.
+Ramdisk class that can use either current method for creating a ramdisk on Linux, currentlyworking on a tmpfs version....  Tests & DevOps creating and managing ramdisks must be carefully managed by root.
 
 ### For Windows
 
 #### winAIMRamdisk
 
-tested on Windows 11 x86_64 and Windows 11 arm64
+Tested on Windows 11 x86_64 and Windows 11 arm64
 
 AIM - whose predecessor is ImDisk. Dropping the work so far with ImDisk since it
 is EOL and doesn't officially support Windows 11.  The "aim_ll.exe" must be installed
 and set up prior to using this project.
 
-NOTE: the aim_ll.exe software must be acquired from 
+NOTE: The aim_ll.exe software must be acquired from 
 [Arsenal Recon](https://github.com/ArsenalRecon/Arsenal-Image-Mounter/tree/master/Command%20line%20applications?)
 
 Please be sure to adhere to the Software License appropriate for your use!
@@ -97,14 +97,21 @@ Future plans to duplicate libraries, tests and examples in other languages as we
 
 Each language should have an eisenban based Kanban board.
 
-```
-src/ports/cpp/ramdisk-cppBoard
-src/ports/golang/ramdisk-goBoard
-src/ports/rust/ramdisk-rsBoard
+The primary/base project project board can be found at:
+
+``` bash
 src/python-ramdisk/ramdiskBoard
 ```
 
-eisenban package can be found at:  https://github.com/clockworksspheres/eisenban
+Ported project boards can be found at:
+
+``` bash
+src/ports/cpp/ramdisk-cppBoard
+src/ports/golang/ramdisk-goBoard
+src/ports/rust/ramdisk-rsBoard
+```
+
+Eisenban package can be found at:  https://github.com/clockworksspheres/eisenban
 
 -----
 
