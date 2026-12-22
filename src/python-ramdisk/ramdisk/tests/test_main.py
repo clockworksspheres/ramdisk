@@ -49,11 +49,46 @@ class TestRamDiskUI(unittest.TestCase):
         # Check Row 1
         actual_odd = self.ui.tableWidget.item(1, 0).background().color()
         self.assertEqual(actual_odd, expected_odd)
-'''
-    def test_window_defaults(self):
-        """Ensure the created window starts with the correct UI configuration."""
-        # Instead of isVisible(), check the palette and default button from __init__
-        self.assertEqual(self.ui.sizeLineEdit.palette(), QApplication.palette())
-        self.assertEqual(self.ui.mountLineEdit.palette(), QApplication.palette())
-        self.assertTrue(self.ui.createPushButton.default())
-'''
+
+    def test_add_multiple_rows_maintains_order(self):
+        """Verify that sequentially adding rows appends them in the correct order."""
+        data = [
+            ("devA", "/mnt/devA"),
+            ("devB", "/mnt/devB"),
+            ("devC", "/mnt/devC"),
+        ]
+        for device, mnt in data:
+            self.widget.add_row(device, mnt)
+
+        for i, (expected_dev, expected_mnt) in enumerate(data):
+            self.assertEqual(self.ui.tableWidget.item(i, 0).text(), expected_dev)
+            self.assertEqual(self.ui.tableWidget.item(i, 1).text(), expected_mnt)
+
+    def test_add_row_with_empty_strings(self):
+        """Verify the function still inserts a row even when strings are empty."""
+        initial_count = self.ui.tableWidget.rowCount()
+        self.widget.add_row("", "")
+    
+        self.assertEqual(self.ui.tableWidget.rowCount(), initial_count + 1)
+        self.assertEqual(self.ui.tableWidget.item(initial_count, 0).text(), "")
+        self.assertEqual(self.ui.tableWidget.item(initial_count, 1).text(), "")
+
+    def test_alternating_colors_progression(self):
+        """
+        Deep verify the row_position % 2 coloring logic in Citation 1.
+        Expected: Row 0 (even)->#f0f0f0, Row 1 (odd)->#ffffff, Row 2 (even)->#f0f0f0
+        """
+        self.widget.add_row("d1", "m1")
+        self.widget.add_row("d2", "m2")
+        self.widget.add_row("d3", "m3")
+
+        colors = [
+            QColor("#f0f0f0"),  # Even
+            QColor("#ffffff"),  # Odd
+            QColor("#f0f0f0"),  # Even
+        ]
+
+        for i in range(3):
+            actual = self.ui.tableWidget.item(i, 0).background().color()
+            self.assertEqual(actual, colors[i], f"Row {i} had wrong color")
+
